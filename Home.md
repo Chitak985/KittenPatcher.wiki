@@ -21,7 +21,9 @@ This example would replace all kittens in EVA mode at the start of the game. Bel
 ## KittenPatcher patch components:
 The `<Patch>...</Patch>` root tag must exist for KittenPatcher to read the file. If the tag is not present, the patch will not be loaded or executed. 
 
-Inside, every `<PatchItem>` tag will be loaded and executed starting from the first tag.
+Inside, every `<PatchItem>` and `<PatchFileDisable>` tag will be loaded and executed starting from the first tag.
+
+Inside a `<PatchFileOperations>`, all `<PatchDelete>` are executed. Each one defines an attribute `File`, which specifies a path to any file. That file will be deleted for the duration of the game session when the patch executes. If the file doesn’t exist or it is a folder, this will be logged and skipped.
 
 Inside the <code>&lt;PatchItem&gt;</code> tag, all <code>&lt;PatchFile&gt;</code> are executed. <code>&lt;PatchFile&gt;</code> selects the file to patch using the <code>File</code> value which will specify the path from <code>Content</code>. (for example, if you want to access <code>Kitten Space Agency/Content/Core/Astronomicals.xml</code>, you will use <code>Core/Astronomicals.xml</code>) The file is checked to exist first, if it does not the <code>&lt;PatchFile&gt;</code> will be skipped and this will be logged.<br> <br>
 
