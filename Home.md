@@ -2,7 +2,7 @@
 
 KittenPatcher is an analog of ModuleManager for KSP, made to patch .xml files effectively. This wiki will provide detailed information on how KittenPatcher works and what it does.
 
-Below is the current version of KittenPatcher's patching syntax. To see the planned syntax and features, go [here](https://github.com/Chitak985/KittenPatcher/wiki/Planned-Features). Every path used in tags is a path from Content, unless stated otherwise. (for example, if you want to access `Kitten Space Agency/Content/Core/Astronomicals.xml`, you will need to use `Core/Astronomicals.xml`)
+Below is the current version of KittenPatcher's patching syntax. To see patching versions by KittenPatcher version, see the side bar. To see the planned syntax and features, go [here](https://github.com/Chitak985/KittenPatcher/wiki/Planned-Features). Every path used in tags is a path from Content, unless stated otherwise. (for example, if you want to access `Kitten Space Agency/Content/Core/Astronomicals.xml`, you will need to use `Core/Astronomicals.xml`)
 
 ## How to create a KittenPatcher patch:
 The base patch must be located in an .xml file somewhere inside your Content folder with root tag `<KittenPatch>`. Every .xml file in the folder is loaded, so it does not matter if the mod containing the .xml file is added to manifest.toml to be loaded by KSA, since KittenPatcher bypasses that.
